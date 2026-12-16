@@ -1,0 +1,6 @@
+{
+  "name": "SentinelFlow IDS",
+  "description": "Adaptive Cyber Threat Detection System with CIC-IDS2017 preprocessing, Decision Tree, Random Forest, Gradient Boosting, Isolation Forest, TreeSHAP explainability, ADWIN concept drift detection, and analyst feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
